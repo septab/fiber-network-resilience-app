@@ -2,6 +2,13 @@
 ### GeoBIM Decision Support Tool
 
 **Kista, Stockholm | Case Study 01**
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://fiber-network-resilience.streamlit.app/)
+
+## Live Application
+
+[Launch the interactive GeoBIM application](https://fiber-network-resilience.streamlit.app/)
+
+Explore routing scenarios, compare performance indicators and investigate the proposed crossing through an interactive map. No installation required.
 
 An interactive GIS-based decision support tool for conceptual fiber network planning and early-stage infrastructure design.
 
